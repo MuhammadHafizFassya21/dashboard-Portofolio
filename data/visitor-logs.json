@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-23T08:09:42.487Z",
-  "totalVisits": 121,
+  "lastUpdated": "2026-12-23T10:10:38.235Z",
+  "totalVisits": 122,
   "logs": [
+    {
+      "id": "vis-1798020638236-jy8mm",
+      "timestamp": "2026-12-23T10:10:38.235Z",
+      "ip": "173.252.82.5",
+      "device": "Mobile",
+      "os": "iOS",
+      "browser": "Safari",
+      "referrer": "lm.facebook.com",
+      "path": "/dashboard"
+    },
     {
       "id": "vis-1798013382488-h0id3",
       "timestamp": "2026-12-23T08:09:42.487Z",
