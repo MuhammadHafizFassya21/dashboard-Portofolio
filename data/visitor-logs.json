@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-23T10:10:38.235Z",
-  "totalVisits": 122,
+  "lastUpdated": "2026-12-26T16:00:18.353Z",
+  "totalVisits": 123,
   "logs": [
+    {
+      "id": "vis-1798300818354-0rgxl",
+      "timestamp": "2026-12-26T16:00:18.353Z",
+      "ip": "49.128.185.30",
+      "device": "Tablet",
+      "os": "Android",
+      "browser": "Chrome",
+      "referrer": "dashboard-portofolio-ten.vercel.app",
+      "path": "/dashboard"
+    },
     {
       "id": "vis-1798020638236-jy8mm",
       "timestamp": "2026-12-23T10:10:38.235Z",
